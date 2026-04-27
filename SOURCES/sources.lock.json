@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "lcms2-2.16.tar.gz",
+      "gost12": "f056f5ac7043dba2415a3f0e777e97c7d928b73c5bf93a71f8984eaa0013fb58",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lcms2-2.16.tar.gz",
+      "remote_url": "http://www.littlecms.com/lcms2-2.16.tar.gz",
+      "sha256": "d873d34ad8b9b4cea010631f1a6228d2087475e4dc5e763eb81acc23d9d45a51",
+      "size": 7632822,
+      "token": "http://www.littlecms.com/lcms2-2.16.tar.gz",
+      "wanted": "lcms2-2.16.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lcms2",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.16-1",
+    "name": "lcms2",
+    "release": "1",
+    "version": "2.16"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lcms2.spec",
+    "gost12": "417f59e5d84fc6f8e7123b4ffae06a0ba1779f49fc29e772bf09727afac9fa8e",
+    "preprocessed_sha256": "0b156ec62c94d34ea3554849a6b0ae4bebf35b9dc0f2f277a74528c42e4728af",
+    "sha256": "68138800353abcf2e9068f85ce09871876d62d8a16c36e03e69e92ab8889710b"
+  }
+}

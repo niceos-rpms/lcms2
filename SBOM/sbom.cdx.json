@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.littlecms.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "lcms2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lcms2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "68138800353abcf2e9068f85ce09871876d62d8a16c36e03e69e92ab8889710b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "60bd358fc144b4f0a9a7cf405f646780418fa88cc7334f0f19d9839fa67149a0"
+        }
+      ],
+      "purl": "pkg:rpm/lcms2@2.16-1",
+      "type": "library",
+      "version": "2.16-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d873d34ad8b9b4cea010631f1a6228d2087475e4dc5e763eb81acc23d9d45a51"
+        }
+      ],
+      "name": "lcms2-2.16.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.littlecms.com/lcms2-2.16.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lcms2-2.16.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.littlecms.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "lcms2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lcms2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "68138800353abcf2e9068f85ce09871876d62d8a16c36e03e69e92ab8889710b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "60bd358fc144b4f0a9a7cf405f646780418fa88cc7334f0f19d9839fa67149a0"
+        }
+      ],
+      "purl": "pkg:rpm/lcms2@2.16-1",
+      "type": "library",
+      "version": "2.16-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

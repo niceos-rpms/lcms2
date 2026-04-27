@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:lcms2:lcms2:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "libjpeg-devel",
+      "libtiff-devel",
+      "meson",
+      "zlib-devel"
+    ],
+    "Provides": [
+      "littlecms-devel = 2.16-1"
+    ],
+    "Requires": [
+      "lcms2(x86-64) = 2.16-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lcms2@2.16-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "60bd358fc144b4f0a9a7cf405f646780418fa88cc7334f0f19d9839fa67149a0",
+  "metadata_format": 2,
+  "package_dir": "lcms2",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lcms2.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lcms2-2.16.tar.gz",
+        "gost12": "f056f5ac7043dba2415a3f0e777e97c7d928b73c5bf93a71f8984eaa0013fb58",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lcms2-2.16.tar.gz",
+        "remote_url": "http://www.littlecms.com/lcms2-2.16.tar.gz",
+        "sha256": "d873d34ad8b9b4cea010631f1a6228d2087475e4dc5e763eb81acc23d9d45a51",
+        "size": 7632822,
+        "token": "http://www.littlecms.com/lcms2-2.16.tar.gz",
+        "wanted": "lcms2-2.16.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.16-1",
+    "gost12": "417f59e5d84fc6f8e7123b4ffae06a0ba1779f49fc29e772bf09727afac9fa8e",
+    "license": "MIT AND GPL-3.0-or-later",
+    "name_tag": "lcms2",
+    "preprocessed_sha256": "0b156ec62c94d34ea3554849a6b0ae4bebf35b9dc0f2f277a74528c42e4728af",
+    "release": "1",
+    "sha256": "68138800353abcf2e9068f85ce09871876d62d8a16c36e03e69e92ab8889710b",
+    "summary": "Color management engine",
+    "url": "http://www.littlecms.com/",
+    "version": "2.16"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.littlecms.com"
+    ]
+  }
+}
